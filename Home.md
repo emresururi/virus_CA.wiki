@@ -5,5 +5,5 @@ Documentation and know-hows for the Cellular Automata modelling of virus spread 
 Developed by Ekin B. & EST for a FIZ434 Project
 
 # Key pages
-## Virus
+## Virus Model
 [Spread parameters](Spread-parameters)
