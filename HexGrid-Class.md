@@ -1,9 +1,9 @@
 This class provides basic layout for 2D hexagonal (armchair) grids. It supports various kinds of indexing and 1:1 maps the grid to a storage matrix.
 
 # Usage
-from HexGrid import *
+`from HexGrid import *`
 
-grid = HexGrid(nx, ny, origin="tl", center_origin=())
+`grid = HexGrid(nx, ny, origin="tl", center_origin=())`
 
 Here, `nx` and `ny` designate the dimensions of the grid with `nx` determining the width and `ny` the height. `origin` and `center_origin` parameters are related to the preferred indexing system and origin location (where applicable).
 
